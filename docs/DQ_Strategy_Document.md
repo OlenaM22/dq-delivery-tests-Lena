@@ -17,7 +17,7 @@
 
 *What is DQ_Delivery and what business problem does the data platform solve? Who uses the Operations Dashboard and what decisions does it support?*
 
-[Your answer]
+[DQ_Delivery is a data platform that helps a delivery company collect and organize its data. It helps the company understand how its operations are performing and find problems using reliable information.]
 
 ### 1.2 Data Sources in Scope
 
@@ -33,13 +33,13 @@
 
 *Who would realistically be on a team running this kind of pipeline (even if some roles are hypothetical for this training project)? What is the DQE specifically responsible for here — and what is explicitly NOT the DQE's job?*
 
-[Your answer]
+[The project team would include data owners, data engineers, analytics engineers, data analysts, and a Data Quality Engineer (DQE). The DQE is responsible for checking that the data is accurate, complete, and consistent.]
 
 ### 1.4 Definition of "Done"
 
 *What does "this project's data quality work is done" mean? Be specific — not "all bugs fixed," but a real, testable definition for a DQE engagement.*
 
-[Your answer]
+[The data quality work is done when the agreed quality rules and data contracts are documented, automated checks are running, and the results are reviewed.The team knows how to check data quality and fix problems, so people can use reliable dashboard data to make business decisions.]
 
 ---
 
