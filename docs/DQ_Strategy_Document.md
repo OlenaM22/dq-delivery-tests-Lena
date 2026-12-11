@@ -17,7 +17,8 @@
 
 *What is DQ_Delivery and what business problem does the data platform solve? Who uses the Operations Dashboard and what decisions does it support?*
 
-[Your answer]
+[DQ_Delivery is a data platform for RutaRápida, a courier company working across five regions in Spain. As orders and regional coverage grew, separate spreadsheets and system checks no longer gave managers a clear view of daily operations.
+The Operations Lead uses the dashboard to improve delivery service and balance courier teams across regions and busy periods. The Finance Lead uses it to assess revenue after cancellations and refunds. The dashboard brings this information together to support daily business decisions.]
 
 ### 1.2 Data Sources in Scope
 
@@ -33,13 +34,13 @@
 
 *Who would realistically be on a team running this kind of pipeline (even if some roles are hypothetical for this training project)? What is the DQE specifically responsible for here — and what is explicitly NOT the DQE's job?*
 
-[Your answer]
+[The team includes the Data Owner, Data Engineer, Analytics Engineer, DQE, Operations Lead, and Finance Lead. The DQE is responsible and accountable for finding and reporting data quality issues, shares responsibility for quarantine rules, proposes fix priorities, and tests dashboard results against acceptance criteria. The DQE is consulted on source contracts, data loading, transformation rules, and production fixes. The DQE does not approve business rules or implement pipeline fixes: the Data Owner approves business rules, while the Data Engineer and Analytics Engineer fix pipeline bugs.]
 
 ### 1.4 Definition of "Done"
 
 *What does "this project's data quality work is done" mean? Be specific — not "all bugs fixed," but a real, testable definition for a DQE engagement.*
 
-[Your answer]
+[The work is done when Delivery and Resource figures match source checks: the on-time rate is within 2 percentage points, cancelled and unassigned orders match, period comparisons are available, and courier workload and regional rankings are confirmed. Revenue must match PMS payments within 1%, refunds must match the finance workbook, duplicates must be handled or disclosed, and trends must use the correct previous periods. DQE tests must pass, the Analytics Engineer confirms the logic, and the Operations Lead signs off Delivery and Resource Load, while the Finance Lead signs off Revenue.]
 
 ---
 
