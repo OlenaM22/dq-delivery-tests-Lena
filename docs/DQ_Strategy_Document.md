@@ -26,9 +26,9 @@ The Operations Lead uses the dashboard to improve delivery service and balance c
 
 | Source System | Format | Provides |
 |---|---|---|
-| CRM | | |
-| OMS | | |
-| PMS | | |
+| CRM | CSV| Customer details and delivery addresses.|
+| OMS | JSON| Orders, order items, order status history, couriers, products, and categories.|
+| PMS | Parquet| Payment transactions and refunds linked to payments.|
 
 ### 1.3 Project Team & DQE Responsibilities
 
@@ -52,7 +52,16 @@ The Operations Lead uses the dashboard to improve delivery service and balance c
 |---|---|
 | DQE | Data Quality Engineer |
 | STM | Source-to-Target Mapping |
-| | |
+| CRM | Customer Relationship Management|
+| OMS | Order Management System||
+| PMS | Payment Management System|
+|OLTP | Online Transaction Processing|
+| API | Application Programming Interface |
+
+| Revenue | Net revenue is the total amount of completed payments minus their completed refunds. Payments with other statuses count as zero. A cancelled order with a completed payment still counts as revenue under the current mapping. The business owner must confirm this rule.|
+
+
+
 
 ---
 
